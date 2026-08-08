@@ -1,0 +1,85 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body, html {
+    width: 100%;
+    height: 100%;
+    font-family: 'Kavivanar', cursive;
+    overflow-x: hidden;
+    background-color: #f4e8d3; /* Light vintage paper color as fallback */
+}
+
+/* Background image setup */
+.bg-image {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('background.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    opacity: 1; /* Full opacity so we can see the beautiful image */
+    z-index: 1;
+}
+
+#tsparticles {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 2;
+}
+
+.content-wrapper {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    z-index: 3;
+}
+
+/* Container to center and format the text */
+.poem-container {
+    padding: 20px;
+    max-width: 650px;
+    width: 100%;
+}
+
+.poem-container p {
+    font-size: 1.35rem;
+    line-height: 2.2;
+    margin-bottom: 25px;
+    text-align: center;
+    /* Deep Rosewood (#4a1c22) - A rich, warm, dark maroon that provides excellent contrast 
+       while staying analogous/monochromatic to the pink rose and beige paper. */
+    color: #4a1c22; 
+    font-weight: 700;
+    /* Subtle highlight text-shadow gives an engraved/letterpress effect on paper */
+    text-shadow: 1px 1px 0px rgba(255, 255, 255, 0.5);
+}
+
+.poem-container p:last-child {
+    margin-bottom: 0;
+}
+
+/* Responsive adjustments for mobile devices */
+@media screen and (max-width: 480px) {
+    .poem-container {
+        padding: 10px;
+    }
+    
+    .poem-container p {
+        font-size: 1.15rem;
+        line-height: 1.9;
+        margin-bottom: 20px;
+    }
+}
